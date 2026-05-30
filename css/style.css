@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wdth@0,91.9;1,91.9&display=swap');
+
+:root{
+    --orange:#ffa500;
+    --dark: #0e1010;
+    --trans: all 0.3s ease-iniout;
+}
+
+*{
+    font-family: "Roboto", serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-transform:capitalize;
+    outline: none;
+    border: none;
+    transition: all .2s linear;
+}
+::selection{
+background: var(--orange);
+color: #fff;
+}
+
+html{
+    font-size: 95%;
+    overflow: hidden;
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+}
+
+header{
+position: fixed;
+top:0;
+left: 0;
+right: 0;
+background-color:var(--trans);
+background: var(--trans);
+z-index: 1000;
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 2rem 9%;
+}
+
+header .logo{
+    font-size: 2rem;
+    font-weight: bolder;
+    color: #0e1010;
+    text-transform: capitalize;
+    text-decoration: none;
+}
+
+header .logo span{
+    color:var(--orange);
+}
+
+header .navbar a{
+    color: #0e1010;
+    font-size: 1rem;
+    margin: 0 .8rem;
+    text-decoration: none;
+}
+
+header .navbar a:hover{
+    color: var(--orange);
+}
+
+header .icons i{
+    font-size: 1rem;
+    color: #0e1010;
+    cursor: pointer;
+    margin-right: 2rem;
+}
+
+header .icons i:hover{
+    color: var(--orange);
+}
+
+header .search-bar-conteiner{
+    position:absolute;
+    top: 100%;
+    left: 0;
+    right:0;
+    padding: 1.5rem 2rem;
+    background-color: var(--trans);
+    border-top: .1rem solid rgba(255,255,255,0.2);
+    display: flex;
+    align-items: center;
+    z-index: 1001;
+    clip-path: polygon(0 0,100% 0,100% 0,0 0);
+}
+/*from js*/
+header .search-bar-conteiner.active{
+    clip-path: polygon(0 0,100% 0,100% 100%,0 100%);
+}
+header .search-bar-conteiner #search-bar{
+    width: 100%;
+    padding: 1rem;
+    text-transform: capitalize;
+    color: #fff;
+    background-color: #333;
+    font-size: 1rem;
+    border-radius: 0.8rem;
+}
+
+header .search-bar-conteiner #search-bar ::placeholder{
+    color: #fff;
+}
+
+header .search-bar-conteiner label{
+    color: #333;
+    cursor: pointer;
+    font-size: 2rem;
+    margin-left: 1.5rem;
+}
+
+header .search-bar-conteiner label:hover{
+    color: var(--orange);
+}
+/*login*/
+.login-form-container{
+    position: fixed;
+    top: 0; left: 0; 
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: transparent;
+    width: 100%;
+    height: 100%;
+    backdrop-filter: blur(20px);
+    background: url(../image/3.jpg)center/cover 
+    no-repeat;
+    z-index: 1000;
+
+}
+
+.login-form-container .form-box-login{
+    margin: 2rem;
+    padding: 1.5rem 2rem;
+
+}
+
+.login-form-container .input-box a{
+    color: #0e1010;
+} 
+
+.login-form-container .input-box{
+    color: var(--trans);
+}
+.login-form-container .form-box-login  .input-box{
+    width: 340px;
+    height: 50px;
+    border-bottom: 2px solid #0e1010;
+    margin: 30px 0;
+}
+.input-box a{
+    position:absolute;
+    right: 37%;
+    
+}
